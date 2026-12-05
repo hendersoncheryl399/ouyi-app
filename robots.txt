@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hendersoncheryl399.github.io/ouyi-app/sitemap.xml
